@@ -4,6 +4,10 @@ All notable changes to `ichava/icon-sets-tabler` follow [Keep a Changelog](https
 
 ## [Unreleased]
 
+### Changed
+
+- The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-tabler`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
+
 ## [0.1.0] - 2026-11-13
 
 First release of `ichava/icon-sets-tabler`. The repository is published as a single commit; the 0.1.x tags cut between 2026-10-23 and 2026-10-27 (v0.1.0 to v0.1.1) are folded into this release, and their notes are kept below under *Archived history*.
