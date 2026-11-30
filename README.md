@@ -1,9 +1,10 @@
 # ichava/icon-sets-tabler
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-tabler)](https://packagist.org/packages/ichava/icon-sets-tabler)
 [![Tests](https://github.com/ichava/icon-sets-tabler/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-tabler/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-tabler/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-tabler/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-tabler` is not on Packagist, and installs come from the GitHub tags.
 
 > Tabler icons for the Ichava Laravel icon ecosystem: 6,581 SVGs across `outline` (5,525) and `filled` (1,056), vendored from `@tabler/icons`.
 
