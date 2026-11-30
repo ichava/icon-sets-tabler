@@ -3,7 +3,7 @@
 *Reference.*
 
 
-`ichava/icon-sets-tabler` ships **6,257 icons across two variants**, relocated here from the README:
+`ichava/icon-sets-tabler` ships **6,581 icons across two variants** (5,525 outline, 1,056 filled), relocated here from the README:
 
 - **Outline** — `2px` stroke, transparent fill, `currentColor` stroke, `stroke-linecap="round"`, `stroke-linejoin="round"`
 - **Filled** — `currentColor` fill, no stroke
