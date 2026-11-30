@@ -6,6 +6,7 @@ All notable changes to `ichava/icon-sets-tabler` follow [Keep a Changelog](https
 
 ### Changed
 
+- Synced to @tabler/icons 3.54.0: 295 icons added, 1 removed and 3 changed, 6,581 in all (5,525 outline, 1,056 filled). The docs and the stray-text file floor say 6,581; they still said 6,257, a count older than the last sync.
 - The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-tabler`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
 
 ## [0.1.0] - 2026-11-13
