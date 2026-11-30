@@ -4,6 +4,10 @@ All notable changes to `ichava/icon-sets-tabler` follow [Keep a Changelog](https
 
 ## [Unreleased]
 
+### Changed
+
+- Synced to @tabler/icons 3.54.0: 295 icons added, 1 removed and 3 changed, 6,581 in all (5,525 outline, 1,056 filled). The docs and the stray-text file floor say 6,581; they still said 6,257, a count older than the last sync.
+
 ## [0.1.0] - 2026-11-13
 
 First release of `ichava/icon-sets-tabler`. The repository is published as a single commit; the 0.1.x tags cut between 2026-10-23 and 2026-10-27 (v0.1.0 to v0.1.1) are folded into this release, and their notes are kept below under *Archived history*.
